@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "HD cam",
+    "slug": "hd-cam-zaaxd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "studio.zaa.hdcam",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "HD cam membutuhkan kamera untuk mengambil foto dan video.",
+        "NSMicrophoneUsageDescription": "HD cam membutuhkan mikrofon untuk merekam suara video.",
+        "NSPhotoLibraryAddUsageDescription": "HD cam menyimpan hasil foto dan video ke galeri."
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan HD cam menggunakan kamera.",
+          "microphonePermission": "Izinkan HD cam menggunakan mikrofon.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Izinkan HD cam mengakses foto.",
+          "savePhotosPermission": "Izinkan HD cam menyimpan foto dan video.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ]
+  }
+}
